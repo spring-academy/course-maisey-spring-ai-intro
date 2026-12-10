@@ -22,6 +22,8 @@ A graph gives you three benefits. The compiler checks that the steps fit togethe
 
 Spring AI Agent uses graphs at two levels. At the large level, a `GraphAgent` coordinates several agents. It has no model of its own, and each of its nodes runs an agent with its own model and tools. At the small level, a `ModelGraphAgent` has one model and its tools, and its graph controls every single model call and every tool call. Both levels use the same nodes, graphs and execution context, so what you learn about one level also applies to the other.
 
+![A GraphAgent without a model whose nodes run a researcher agent and a reviewer agent, each with its own model, next to a ModelGraphAgent with one model whose graph runs a model call and a check written in your own code](https://raw.githubusercontent.com/spring-academy/course-maisey-spring-ai-intro/refs/heads/main/metadata/lms/06-agentic-ai/08-spring-ai-agent-article/assets/graph-levels.svg)
+
 ## Getting Started
 
 Spring AI Agent requires Spring AI 2.1. All its modules use the `org.springframework.experimental.ai` group id. There is no BOM yet, so you set the version yourself. On [start.spring.io](https://start.spring.io) you find it as the **Spring AI Agent** dependency.
@@ -129,6 +131,8 @@ Graph<String, Boolean> graph = Graph.builder()
 
 Each graph has a `start` node and an `end` node. The compiler checks the edges. For example, `g.edge(g.start, umbrella)` would not compile, because the input of the graph is a `String` and not a `Forecast`.
 
+![A typed graph where the start passes a String to the forecast node, the forecast node passes a Forecast to the umbrella node, and the umbrella node passes a Boolean to the end. A dashed edge from the start directly to the umbrella node is crossed out, because a String is not a Forecast and the edge does not compile](https://raw.githubusercontent.com/spring-academy/course-maisey-spring-ai-intro/refs/heads/main/metadata/lms/06-agentic-ai/08-spring-ai-agent-article/assets/typed-graph.svg)
+
 A node also declares what it needs from the run. An `action(..)` that only takes the input needs nothing. An `action(..)` that takes the input and the context gets the `ExecutionContext`. And `actionWithModel(..)` gets a `ModelExecutionContext`, which can also call the model. A `GraphAgent` has no model, so it fails to build when one of its nodes needs one.
 
 There are three kinds of edges. A normal `edge(..)` always connects two nodes. A `conditionalEdge(..)` is only used when a condition on the output is true. A `transformingEdge(..)` converts the output of one node into the input of the next node. The edges of a node are checked in the order in which you add them, and the first edge that matches is used. **Cycles** are allowed, and the built-in tool loop is a cycle itself.
@@ -227,6 +231,8 @@ The **propagation** of a subagent decides how much of the conversation of its pa
 | `FORKED` | Starts with a copy of the conversation of the parent. Nothing goes back. |
 | `ISOLATED` | Starts with an empty conversation and only sees its input. |
 
+![Three propagation modes. With DELEGATED the subagent starts with a copy of the parent conversation, and its request and final answer go back to the parent. With FORKED it also starts with a copy, but nothing goes back. With ISOLATED it starts with an empty conversation and only gets its input](https://raw.githubusercontent.com/spring-academy/course-maisey-spring-ai-intro/refs/heads/main/metadata/lms/06-agentic-ai/08-spring-ai-agent-article/assets/propagation.svg)
+
 `DELEGATED` is the default for a subagent node, because for the user it feels like one conversation. `FORKED` is a good fit for a judge that rates an answer. The judge must see the answer, but its rating must not end up in the conversation. `ISOLATED` fits a specialist that should only work with the input you give it. A custom propagation can also give a subagent a private conversation, or a lower iteration budget.
 
 ```java
@@ -244,6 +250,8 @@ Evaluation evaluation = judgeAgent
 ## Parallel Execution
 
 A graph runs only one node at a time. For parallel steps there is a special node, which you create with `AgentNodes.parallel(..)`. It contains other nodes and starts each of them as a branch on its own thread, a virtual thread on Java 21 and later. It returns when its **selection policy** is satisfied.
+
+![A parallel node that sends its input to a security review, a performance review and a style review, each running as a branch on its own thread. A selection policy collects the outputs of the branches and returns the output of the node](https://raw.githubusercontent.com/spring-academy/course-maisey-spring-ai-intro/refs/heads/main/metadata/lms/06-agentic-ai/08-spring-ai-agent-article/assets/parallel.svg)
 
 ```java
 // All outputs, in the order of the branches
@@ -336,6 +344,8 @@ Agent<String, SupportResponse> agent = GraphAgent.builder(graph)
 ```
 
 The same mechanism makes **human in the loop** possible. A node throws an `InteractionRequiredException` with a question, and the run stops. `result(..)` throws the exception to your code, and your code sends the question to the user. When the answer arrives, `resumeResult(runId, answer)` continues the run, and the node reads the answer with `consumeResumeValue(..)`.
+
+![A graph with a model call that checks the question, an interrupt node and a model call that answers. A checkpoint is saved after the check. The interrupt node pauses the run with a question for a human, and the answer of the human resumes the run at the last checkpoint, so the interrupt node runs again](https://raw.githubusercontent.com/spring-academy/course-maisey-spring-ai-intro/refs/heads/main/metadata/lms/06-agentic-ai/08-spring-ai-agent-article/assets/human-in-the-loop.svg)
 
 ```java
 Node<String, String> askVersion = AgentNodes.interrupt("askVersion", String.class, String.class,

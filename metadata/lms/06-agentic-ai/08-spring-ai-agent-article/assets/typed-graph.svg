@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 600" font-family="'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0.5,0.5 L8,4 L0.5,7.5" fill="none" stroke="#7a8896" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0.5,0.5 L8,4 L0.5,7.5" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="2000" height="600" fill="#ffffff"/>
+
+  <!-- Edges -->
+  <g stroke="#7a8896" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M210,300 L330,300"/>
+    <path d="M750,300 L1010,300"/>
+    <path d="M1430,300 L1790,300"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="12 10" marker-end="url(#arrowRed)">
+    <path d="M135,355 C135,520 1220,520 1220,375"/>
+  </g>
+
+  <rect x="60" y="245" width="150" height="110" rx="10" fill="#eef1f4"/>
+  <text x="135.0" y="310.0" text-anchor="middle" font-size="28" font-weight="700" fill="#5b6b7a">Start</text>
+  <rect x="330" y="225" width="420" height="150" rx="16" fill="#e3eef5" stroke="#2b6a8f" stroke-width="3"/>
+  <text x="540.0" y="295.0" text-anchor="middle" font-size="32" font-weight="700" fill="#1c3d5a">forecast</text>
+  <text x="540.0" y="335.0" text-anchor="middle" font-size="24" fill="#5b6b7a" font-family="Menlo, Consolas, monospace">actionWithModel(..)</text>
+  <rect x="1010" y="225" width="420" height="150" rx="16" fill="#ffffff" stroke="#6aa84f" stroke-width="3"/>
+  <text x="1220.0" y="295.0" text-anchor="middle" font-size="32" font-weight="700" fill="#1c3d5a">umbrella</text>
+  <text x="1220.0" y="335.0" text-anchor="middle" font-size="24" fill="#5b6b7a" font-family="Menlo, Consolas, monospace">action(..)</text>
+  <rect x="1790" y="245" width="150" height="110" rx="10" fill="#eef1f4"/>
+  <text x="1865.0" y="310.0" text-anchor="middle" font-size="28" font-weight="700" fill="#5b6b7a">End</text>
+  <text x="270" y="276" text-anchor="middle" font-size="24" fill="#7a8896" font-family="Menlo, Consolas, monospace">String</text>
+  <text x="880" y="276" text-anchor="middle" font-size="24" fill="#7a8896" font-family="Menlo, Consolas, monospace">Forecast</text>
+  <text x="1610" y="276" text-anchor="middle" font-size="24" fill="#7a8896" font-family="Menlo, Consolas, monospace">Boolean</text>
+  <circle cx="678" cy="481" r="22" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+  <path d="M669,472 L687,490 M687,472 L669,490" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+  <text x="678" y="560" text-anchor="middle" font-size="24" fill="#c0392b">A String is not a Forecast, so this edge does not compile</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 760" font-family="'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0.5,0.5 L8,4 L0.5,7.5" fill="none" stroke="#7a8896" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="2000" height="760" fill="#ffffff"/>
+
+  <rect x="90" y="95" width="500" height="175" rx="22" fill="#f4f8fb" stroke="#2b6a8f" stroke-width="3"/>
+  <rect x="90" y="430" width="500" height="235" rx="22" fill="#f4f8fb" stroke="#2b6a8f" stroke-width="3"/>
+  <rect x="750" y="95" width="500" height="175" rx="22" fill="#f4f8fb" stroke="#2b6a8f" stroke-width="3"/>
+  <rect x="750" y="430" width="500" height="235" rx="22" fill="#f4f8fb" stroke="#2b6a8f" stroke-width="3"/>
+  <rect x="1410" y="95" width="500" height="175" rx="22" fill="#f4f8fb" stroke="#2b6a8f" stroke-width="3"/>
+  <rect x="1410" y="430" width="500" height="235" rx="22" fill="#f4f8fb" stroke="#2b6a8f" stroke-width="3"/>
+  <!-- Edges -->
+  <g stroke="#7a8896" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M260,270 L260,430"/>
+    <path d="M420,430 L420,270"/>
+    <path d="M920,270 L920,430"/>
+    <path d="M1660,270 L1660,430"/>
+  </g>
+
+  <text x="340" y="60" text-anchor="middle" font-size="32" font-weight="700" fill="#1c3d5a">DELEGATED</text>
+  <text x="340" y="140" text-anchor="middle" font-size="26" font-weight="700" fill="#1c3d5a">Parent conversation</text>
+  <rect x="150" y="160" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="150" y="190" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="150" y="220" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <text x="340" y="475" text-anchor="middle" font-size="26" font-weight="700" fill="#1c3d5a">Subagent conversation</text>
+  <rect x="150" y="495" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="150" y="525" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="150" y="555" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="150" y="585" width="380" height="22" rx="11" fill="#e3eef5" stroke="#2b6a8f" stroke-width="2"/>
+  <rect x="150" y="615" width="380" height="22" rx="11" fill="#e3eef5" stroke="#2b6a8f" stroke-width="2"/>
+  <text x="1000" y="60" text-anchor="middle" font-size="32" font-weight="700" fill="#1c3d5a">FORKED</text>
+  <text x="1000" y="140" text-anchor="middle" font-size="26" font-weight="700" fill="#1c3d5a">Parent conversation</text>
+  <rect x="810" y="160" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="810" y="190" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="810" y="220" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <text x="1000" y="475" text-anchor="middle" font-size="26" font-weight="700" fill="#1c3d5a">Subagent conversation</text>
+  <rect x="810" y="495" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="810" y="525" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="810" y="555" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="810" y="585" width="380" height="22" rx="11" fill="#e3eef5" stroke="#2b6a8f" stroke-width="2"/>
+  <rect x="810" y="615" width="380" height="22" rx="11" fill="#e3eef5" stroke="#2b6a8f" stroke-width="2"/>
+  <text x="1660" y="60" text-anchor="middle" font-size="32" font-weight="700" fill="#1c3d5a">ISOLATED</text>
+  <text x="1660" y="140" text-anchor="middle" font-size="26" font-weight="700" fill="#1c3d5a">Parent conversation</text>
+  <rect x="1470" y="160" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="1470" y="190" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <rect x="1470" y="220" width="380" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <text x="1660" y="475" text-anchor="middle" font-size="26" font-weight="700" fill="#1c3d5a">Subagent conversation</text>
+  <rect x="1470" y="495" width="380" height="22" rx="11" fill="#e3eef5" stroke="#2b6a8f" stroke-width="2"/>
+  <rect x="1470" y="525" width="380" height="22" rx="11" fill="#e3eef5" stroke="#2b6a8f" stroke-width="2"/>
+  <text x="240" y="358" text-anchor="end" font-size="24" fill="#7a8896">Copy</text>
+  <text x="440" y="345" text-anchor="start" font-size="24" fill="#7a8896">Request and</text>
+  <text x="440" y="375" text-anchor="start" font-size="24" fill="#7a8896">final answer</text>
+  <text x="900" y="358" text-anchor="end" font-size="24" fill="#7a8896">Copy</text>
+  <text x="1040" y="358" text-anchor="start" font-size="24" fill="#7a8896">Nothing goes back</text>
+  <text x="1680" y="358" text-anchor="start" font-size="24" fill="#7a8896">Only the input</text>
+  <rect x="560" y="715" width="120" height="22" rx="11" fill="#ffffff" stroke="#7a8896" stroke-width="2"/>
+  <text x="700" y="734" text-anchor="start" font-size="24" fill="#5b6b7a">Messages of the parent</text>
+  <rect x="1080" y="715" width="120" height="22" rx="11" fill="#e3eef5" stroke="#2b6a8f" stroke-width="2"/>
+  <text x="1220" y="734" text-anchor="start" font-size="24" fill="#5b6b7a">New messages of the subagent</text>
+</svg>
