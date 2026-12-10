@@ -1,0 +1,14 @@
+{
+    "id": "spring-maisey-agentic-ai-module-spring-ai-agent-lab",
+    "slug": "spring-ai-agent-lab",
+    "title": "Lab - Spring AI Agent (Incubating)",
+    "status": "live",
+    "type": "lab",
+    "entitlements": ["auth"],
+    "duration": 2400,
+    "order": 9,
+    "settings": {
+        "educates": "spring-maisey-spring-ai-agent",
+        "manualCompletion": true
+    }
+}

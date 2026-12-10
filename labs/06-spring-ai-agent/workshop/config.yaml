@@ -1,0 +1,13 @@
+pathways:
+  default: workshop
+
+  paths:
+    workshop:
+      title: "Spring AI Agent (Incubating)"
+
+      steps:
+      - 01-getting-started
+      - 02-first-agent
+      - 03-evaluator-optimizer-graph
+      - 04-watch-the-agent
+      - 05-human-in-the-loop

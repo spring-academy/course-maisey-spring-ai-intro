@@ -3,7 +3,7 @@ The patterns from the previous section are just shapes you build with the `ChatC
 Spring AI is still evolving, and today the single agent with harness patterns around one loop is where the framework is most mature. 
 Complex multi-agent orchestration is not part of the API yet, which matches the state of the industry, where its value is still being proven.
 
-That said, the Spring AI team is already preparing the next steps, with durable multi-agent orchestration and higher level, more opinionated agentic abstractions targeted at the coming releases.
+That said, the Spring AI team is already preparing the next steps. The incubating **Spring AI Agent** project brings typed agents, graph based multi-agent orchestration and durable runs, and it is planned to become part of Spring AI 3.0. You get to know it at the end of this module.
 
 Some patterns are already provided out of the box, and this article walks through those in detail. The remaining ones exist as experimental implementations and are planned to become generally available in future releases. For those, the article shows what each one provides and how you would use it in code, but treat the samples as a first impression rather than as a stable API, because they will probably still change.
 
@@ -199,6 +199,6 @@ The subagents themselves are Markdown files in an `agents` directory, the same s
 
 ### Agent-to-Agent (A2A)
 
-Once your subagents no longer live in the same application, the Agent2Agent protocol lets them find and call each other across services, teams, and languages. It is a protocol of its own, just like MCP, so it has dedicated sections at the end of this module.
+Once your subagents no longer live in the same application, the Agent2Agent protocol lets them find and call each other across services, teams, and languages. It is a protocol of its own, just like MCP, so it has dedicated sections later in this module.
 
-The series has grown beyond this list as well, with long term memory through `AutoMemoryTools` and an event sourced Session API that is meant to replace `ChatMemory`.
+The series has grown beyond this list as well, with long term memory through `AutoMemoryTools` and an event sourced Session API that is meant to replace `ChatMemory`. That Session API is part of Spring AI itself since version 2.1, and you use it together with Spring AI Agent at the end of this module.

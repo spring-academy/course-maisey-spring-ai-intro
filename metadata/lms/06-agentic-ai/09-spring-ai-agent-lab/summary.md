@@ -1,0 +1,1 @@
+You moved the support assistant onto Spring AI Agent. A ChatClientAgent with a SessionFeature replaced the chat memory, a graph of agents replaced the self refining evaluator optimizer advisor, listeners made every step of a run visible, and a graph node with a CheckpointFeature brought back the human in the loop that asks for the Spring Boot version.

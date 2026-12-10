@@ -1,0 +1,12 @@
+{
+    "id": "spring-maisey-agentic-ai-module-spring-ai-agent-article",
+    "slug": "spring-ai-agent",
+    "title": "Spring AI Agent (Incubating)",
+    "status": "live",
+    "type": "article",
+    "duration": 1800,
+    "order": 8,
+    "settings": {
+        "manualCompletion": true
+    }
+}

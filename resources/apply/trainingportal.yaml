@@ -70,6 +70,12 @@ spec:
       deadline: 80m
       overdue: 2m
       reserved: ${TRAINING_PORTAL_RESERVED}
+    - name: spring-maisey-spring-ai-agent
+      expires: 50m
+      orphaned: 10m
+      deadline: 100m
+      overdue: 2m
+      reserved: ${TRAINING_PORTAL_RESERVED}
     - name: spring-maisey-observability
       expires: 30m
       orphaned: 10m

@@ -22,6 +22,7 @@ add-files-to-archive:
 
 	labs/complete/sample-app/mvnw -f labs/complete/sample-app dependency:go-offline
 	labs/complete/spring-releases-mcp-server/mvnw -f labs/complete/spring-releases-mcp-server dependency:go-offline
+	labs/complete/sample-app-agent/mvnw -f labs/complete/sample-app-agent dependency:go-offline
 	tar -czvf build/m2-repository.tar.gz -C ${HOME}/.m2 repository
 
 build-date:

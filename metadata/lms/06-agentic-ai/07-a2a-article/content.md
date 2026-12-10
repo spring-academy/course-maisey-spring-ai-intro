@@ -1,6 +1,6 @@
 You now know what A2A is and how agents use it to work together.
 
-The protocol itself is implemented by the official [A2A Java SDK](https://github.com/a2aproject/a2a-java), which covers the data model, the protocol bindings, and a client for calling remote agents. For the server side there is a deeper integration into Spring AI with the experimental [spring-ai-a2a](https://github.com/spring-ai-community/spring-ai-a2a) project. For the client side there is no dedicated Spring AI integration yet, so you work with the plain Java SDK.
+The protocol itself is implemented by the official [A2A Java SDK](https://github.com/a2aproject/a2a-java), which covers the data model, the protocol bindings, and a client for calling remote agents. For the server side there is a deeper integration into Spring AI with the experimental [spring-ai-a2a](https://github.com/spring-ai-community/spring-ai-a2a) project. For the client side this article uses the plain Java SDK. The incubating Spring AI Agent project, which you get to know in the next sections, adds A2A modules for both sides that put a remote agent behind the same interface as a local one.
 
 ## Calling a Remote Agent as a Client
 
